@@ -1,4 +1,5 @@
 const Flavors = () => {
+  const test = screen.width;
   const flavors = [
     "chocolate moist",
     "red velvet",
@@ -6,17 +7,7 @@ const Flavors = () => {
     "mocha",
     "vanilla chiffon",
   ];
-  return (
-    <section>
-      <div className="flex w-full gap-5 border">
-        {flavors.map((flavor, i) => (
-          <div key={i} className="border whitespace-nowrap">
-            {flavor}
-          </div>
-        ))}
-      </div>
-    </section>
-  );
+  return <section className="bg-red-200">{test}</section>;
 };
 
 export default Flavors;

@@ -1,4 +1,5 @@
 import Carousel from "../components/Carousel";
+import Flavors from "../components/Flavors";
 
 const Home = () => {
   return (
@@ -6,7 +7,9 @@ const Home = () => {
       <div className="flex w-full justify-center pt-5">
         <Carousel />
       </div>
-      <div></div>
+      <div>
+        <Flavors />
+      </div>
     </main>
   );
 };
