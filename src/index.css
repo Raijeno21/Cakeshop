@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme {
+  --color-maincolor: #ff0099;
+  --color-secondary: #ff3aae;
+  --color-medium: #ff73c3;
+  --color-lightpink: #ffacd8;
+  --color-pastel: #ffe5ec;
+}
+body {
+  background-color: #ffe5ec;
+}
+.currentCarousel0 {
+  background-color: #ff0099;
+}

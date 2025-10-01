@@ -1,0 +1,17 @@
+export const icons = {
+  heart: (
+    <svg
+      width="100%"
+      height="100%"
+      viewBox="0 0 32 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M15.9995 28.0722C-10.6667 13.3333 7.99999 -2.66667 15.9995 7.45074C24 -2.66667 42.6666 13.3333 15.9995 28.0722Z"
+        stroke="currentColor"
+        strokeWidth="1.5"
+      />
+    </svg>
+  ),
+};
